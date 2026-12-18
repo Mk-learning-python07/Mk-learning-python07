@@ -2,7 +2,6 @@
 
 Chemical engineer working on **adsorption-based carbon capture** at the University of Alberta (Laboratory for Advanced Separation Processes), after five years in upstream oil & gas process engineering at ExxonMobil.
 
-I turn published adsorption models into tools you can open and use, each checked against the data in its source papers.
 
 ---
 
